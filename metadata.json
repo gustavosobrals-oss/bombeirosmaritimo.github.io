@@ -1,0 +1,7 @@
+{
+  "name": "Bombeiros Marítimo - Registro de Ocorrências",
+  "description": "Sistema profissional para registro e gestão de ocorrências de salvamento marítimo com captura automática de coordenadas GPS.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
